@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+python-dotenv
+pandas
+duckdb
+pyarrow
+openpyxl
+sqlglot
+langchain
+langgraph
+langchain-groq
+pytest
+httpx

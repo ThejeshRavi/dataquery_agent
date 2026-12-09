@@ -1,0 +1,11 @@
+﻿product,region,quantity,revenue
+Laptop,East,10,10000
+Phone,West,20,16000
+Tablet,North,15,7500
+Laptop,South,8,8000
+Phone,East,25,20000
+Tablet,West,12,6000
+Laptop,North,7,7000
+Phone,South,18,14400
+Tablet,East,10,5000
+Laptop,West,9,9000
